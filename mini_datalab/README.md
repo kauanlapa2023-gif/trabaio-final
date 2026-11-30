@@ -24,15 +24,3 @@ python -m venv .venv
 
 O Streamlit abrira o aplicativo no navegador. Envie um CSV na barra lateral ou
 selecione a base de exemplo.
-
-## Usar a analise em Python
-
-```python
-import pandas as pd
-from analytics import analyze_dataframe, interpret_chart
-
-data = pd.read_csv("dados.csv")
-results = analyze_dataframe(data)
-print(results["conclusions"])
-print(interpret_chart("histograma", data, x="idade"))
-```
